@@ -6,6 +6,10 @@ Proje kartlarının kapak görselleri buraya, tam olarak bu isimlerle:
   project-4.jpg   ProjectMinguinho   — dikey kart, önerilen oran 3:4       (ör. 900x1200) — VİDEO POSTER olarak kullanılıyor, ayrıca aşağıya bak
   project-5.jpg   Lost Temple        — geniş kart, önerilen oran 16:9 / 2:1 (ör. 1600x800)
   project-6.jpg   Ironclad           — kare kart,  önerilen oran 1:1       (ör. 1000x1000)
+  project-7.jpg   Oyun Konseptleri   — tam genişlik PDF kartı, önerilen oran 21:9 / 16:9
+  project-8.jpg   Rüya Ağacı         — kare kart,  önerilen oran 1:1       (katkim detay için project-8-wide.jpg)
+  project-9.jpg   Aloft              — kare kart,  önerilen oran 1:1       (katkim detay için project-9-wide.jpg)
+  project-10.jpg  Infinity Science   — kare kart,  önerilen oran 1:1
 
 Görsel object-cover ile kırpılarak kutuyu dolduruyor, bu yüzden yukarıdaki
 orana yakın bir görsel verirseniz kırpılma az/istenmeyen şekilde olmaz.

@@ -85,5 +85,42 @@ const KATKIM_PROJECTS = {
       "UI tasarımlarını ben yaptım ve Photoshop ile hazırladım.",
       "Proje geliştirme sürecinde tamamlanmadan sonlandı."
     ]
+  },
+  8: {
+    title: "Rüya Ağacı — Bulmaca & Macera Oyunu",
+    image: "photos/projects/project-8-wide.jpg",
+    link: "https://red-panda-studioo.itch.io/rya-aac",
+    tools: ["Unity", "C#", "LLM"],
+    summary: "Teknopark İstanbul ev sahipliğindeki Oyun Sende Game Jam'de 2.'lik ödülü kazanan; Osman Bey'in Şeyh Edebali'nin evinde gördüğü çorak bir rüyada geçen birinci şahıs bulmaca macera oyunudur. Nesneler arasında hareket, sıçrayış ve uzama özelliklerini aktararak engelleri aşar; her bölüm sonunda çorak dünyayı yeniden yeşertirsiniz.",
+    process: [
+      "Oyun Sende Game Jam'in 'Bir Varmış, Bir Yokmuş' teması doğrultusunda geliştirici (Developer) rolüyle mekanik ve sistem kodlamasını üstlendim.",
+      "Nesneler arasında Hareket, Sıçrayış ve Uzama özelliklerini birbirine aktarma üzerine kurulu temel bulmaca mekaniğini ve birinci şahıs etkileşim sistemini Unity ve C# ile kurguladım.",
+      "Bölüm sonlarında çorak vadinin yeşermesi, derenin dolması, otakların ve caminin yükselmesi gibi dünyayı dönüştüren sekansları oyun akışına entegre ettim.",
+      "Geliştirme ve araç üretimi sürecinde LLM (Claude) desteğinden faydalanarak game jam süresini verimli kullandım ve çıktıları proje mimarisine uyarladım."
+    ]
+  },
+  9: {
+    title: "Aloft — Atmosferik Hikaye Oyunu",
+    image: "photos/projects/project-9-wide.jpg",
+    link: "https://olcayayv.itch.io/aloft",
+    tools: ["Unity", "C#"],
+    summary: "Parlak bir öğleden sonra rüzgarın uçurtmasını alıp götürmesiyle masum çocukluk dünyasından savaşın soğuk ve gri gerçekliğine sürüklenen bir çocuğun yolculuğunu çevre, ışık ve ses üzerinden sözsüz olarak anlatan 2.5D atmosferik hikaye oyunudur.",
+    process: [
+      "Projede geliştirici (Developer) olarak yer alıp 2.5D karakter kontrolcüsü ve oynanış mekaniklerini Unity ve C# ile geliştirdim.",
+      "Hafif ve ağır engelleri itme-çekme, raylı vagonu hareket ettirme ile tanklardan ve arama projektörlerinden gizlenme mekaniklerini kodladım.",
+      "Her biri kendi kamera kurgusuna, müziğine ve atmosferine sahip 5 bölüm arasındaki geçişleri, renk paletinin sıcak pastellerden kül grisine dönüşümünü ve çevresel etkileşimleri entegre ettim."
+    ]
+  },
+  10: {
+    title: "Infinity Science — İnteraktif Kurgu",
+    image: "photos/projects/project-10.jpg",
+    link: "https://emirhan-acar.itch.io/infinity-science",
+    tools: ["Photoshop", "Twine", "HTML5"],
+    summary: "Topkapı Üniversitesi Level Tasarımı dersi kapsamında 3 kişilik bir ekiple Twine oyun motoru kullanılarak geliştirilen; oyuncunun seçimleriyle yön verdiği ve 5 farklı sona ulaşabilen tekinsiz atmosferli bir interaktif hikaye projesidir.",
+    process: [
+      "Üretken yapay zeka kullanılmadan geliştirilen projede görsel tasarım sorumluluğunu üstlendim.",
+      "Oyunun tekinsiz atmosferini ve gerilim tonunu destekleyen sahne, kapak ve arayüz görsellerini hazırladım.",
+      "Dallanan hikaye yapısına ve 5 farklı sona uyum sağlayacak görsel dili ekip arkadaşlarımla birlikte Twine (HTML5) yapısına entegre ettim."
+    ]
   }
 };
